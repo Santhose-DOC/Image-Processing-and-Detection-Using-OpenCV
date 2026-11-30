@@ -200,25 +200,20 @@ plt.axis("off")
 plt.show()
 ```
 
-### IV) OpenCV Installation Verification
-
-```python
-import cv2
-
-print("OpenCV Version:", cv2.__version__)
-print("OpenCV Location:", cv2.__file__)
-print("DNN available:", hasattr(cv2, "dnn"))
-print("Caffe loader available:", hasattr(cv2.dnn, "readNetFromCaffe"))
-```
 
 ## Output
 
-1. **ROI Segmentation:** The original image is displayed, followed by an image in which only the selected rectangular Region of Interest is retained; pixels outside the selected region are black.
-2. **Handwriting Detection:** The program displays the original image, its Canny edge map, and a result image containing green bounding boxes around detected contours whose areas exceed 50 pixels.
-3. **Object Detection:** The program displays the input image with bounding boxes and class labels for objects detected with confidence greater than 0.5.
-4. **Installation Verification:** The final verification cell prints the installed OpenCV version, its module location, and whether the DNN module and Caffe model loader are available.
+**ROI Segmentation:** The original image is displayed, followed by an image in which only the selected rectangular Region of Interest is retained; pixels outside the selected region are black.
 
-*Note: The exact visual output and detected objects depend on the input images and the model files used.*
+<img width="262" height="328" alt="image" src="https://github.com/user-attachments/assets/e4ef537d-c63e-4e00-af6f-1cfad1c37714" />
+
+**Handwriting Detection:** The program displays the original image, its Canny edge map, and a result image containing green bounding boxes around detected contours whose areas exceed 50 pixels.
+
+<img width="413" height="206" alt="image" src="https://github.com/user-attachments/assets/c6ee812e-cec4-4423-9b50-f980e809cb36" />
+
+**Object Detection:** The program displays the input image with bounding boxes and class labels for objects detected with confidence greater than 0.5.
+
+<img width="728" height="587" alt="image" src="https://github.com/user-attachments/assets/10ec6ce1-29c0-4861-bcd3-0648fa071071" />
 
 ## Result
 
