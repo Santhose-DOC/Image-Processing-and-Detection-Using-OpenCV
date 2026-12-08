@@ -203,17 +203,47 @@ plt.show()
 
 ## Output
 
-**ROI Segmentation:** The original image is displayed, followed by an image in which only the selected rectangular Region of Interest is retained; pixels outside the selected region are black.
+### I) ROI Segmentation
 
-<img width="262" height="328" alt="image" src="https://github.com/user-attachments/assets/e4ef537d-c63e-4e00-af6f-1cfad1c37714" />
+### Original image 
 
-**Handwriting Detection:** The program displays the original image, its Canny edge map, and a result image containing green bounding boxes around detected contours whose areas exceed 50 pixels.
+<img width="342" height="434" alt="download" src="https://github.com/user-attachments/assets/86363f1a-701f-41d7-b8a7-c5ba3138e316" />
 
-<img width="413" height="206" alt="image" src="https://github.com/user-attachments/assets/c6ee812e-cec4-4423-9b50-f980e809cb36" />
 
-**Object Detection:** The program displays the input image with bounding boxes and class labels for objects detected with confidence greater than 0.5.
 
-<img width="728" height="587" alt="image" src="https://github.com/user-attachments/assets/10ec6ce1-29c0-4861-bcd3-0648fa071071" />
+### Segmented ROI image are displayed.
+
+
+<img width="296" height="410" alt="download" src="https://github.com/user-attachments/assets/544c28f4-d066-4a2f-a1e4-cdf11b58f82d" />
+
+
+### II) Handwriting Detection
+
+### Original image
+
+<img width="489" height="410" alt="download" src="https://github.com/user-attachments/assets/806ed1f2-4290-49fd-ae36-3fb17f9d9975" />
+
+
+### Canny Edge Detection output 
+
+<img width="489" height="410" alt="download" src="https://github.com/user-attachments/assets/523d15fb-aaeb-451e-8673-bdadaf93f3b4" />
+
+
+### Handwriting detection result with bounding boxes are displayed.
+
+
+<img width="489" height="410" alt="download" src="https://github.com/user-attachments/assets/7d5d15c3-98b7-4be6-9714-df1bc875a54d" />
+
+
+
+### III) Object Detection using MobileNet-SSD
+
+### Detected objects are displayed with green bounding boxes and their corresponding class labels.
+
+
+<img width="516" height="343" alt="download" src="https://github.com/user-attachments/assets/5ae6de4a-d8ff-484e-ba91-c631b5401b8c" />
+
+
 
 ## Result
 
