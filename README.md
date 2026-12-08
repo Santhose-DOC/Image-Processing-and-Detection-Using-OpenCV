@@ -91,7 +91,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read the image
-image = cv2.imread('your_image_1.jpg')
+image = cv2.imread('hand.png')
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 
 # Display the original image
@@ -159,7 +159,7 @@ class_labels = {
 }
 
 # Read the input image
-image = cv2.imread('image1.webp')
+image = cv2.imread('group.png')
 (h, w) = image.shape[:2]
 
 # Convert image to RGB for display
